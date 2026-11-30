@@ -10,4 +10,6 @@ public interface AdocaoRepository extends JpaRepository<Adocao, Long> {
     boolean existsByPetIdAndStatus(Long idPet, StatusAdocao status);
 
     boolean existsByTutorIdAndStatus(@NotNull Long aLong, StatusAdocao statusAdocao);
+
+    Integer countByTutorIdAndStatus(@NotNull Long aLong, StatusAdocao statusAdocao);
 }
